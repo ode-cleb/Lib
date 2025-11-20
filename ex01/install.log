@@ -1,0 +1,18 @@
+Collecting git+https://github.com/jaraco/path.git
+  Cloning https://github.com/jaraco/path.git to /tmp/pip-req-build-hb4ovitw
+  Running command git clone --filter=blob:none --quiet https://github.com/jaraco/path.git /tmp/pip-req-build-hb4ovitw
+  Resolved https://github.com/jaraco/path.git to commit 0f86209f11199ceaff788c73f96ea5b5ec2318ee
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: path
+  Building wheel for path (pyproject.toml): started
+  Building wheel for path (pyproject.toml): finished with status 'done'
+  Created wheel for path: filename=path-17.1.1-py3-none-any.whl size=23936 sha256=bb65b2ea8e4021a7e691ca2f6e34617151040c5c9eba6fe2dbb20e1aa80ae623
+  Stored in directory: /tmp/pip-ephem-wheel-cache-yzcbhlng/wheels/8e/2a/f9/89932a173e562461d75eda9daa7d1d8191fc502c14216b084c
+Successfully built path
+Installing collected packages: path
+Successfully installed path-17.1.1
